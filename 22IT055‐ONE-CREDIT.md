@@ -5,3 +5,7 @@
 ****
 **3]Git account created**
 ![image](https://github.com/user-attachments/assets/c732599b-bfab-46dc-a77d-18787ba7293e)
+4] docker account create
+5]Git resporitory
+![image](https://github.com/user-attachments/assets/1532efbe-1f06-4928-8b30-4bede68215c7)
+
