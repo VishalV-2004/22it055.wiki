@@ -19,6 +19,8 @@
 ![image](https://github.com/user-attachments/assets/006eff0c-8029-4026-a287-2f54ed3446df)
 **9]GIT LOG & BRANCH**
 ![image](https://github.com/user-attachments/assets/7e2505d3-2a8f-4150-a90a-25da9c962fdf)
+**10] GIT PUSH**
+![image](https://github.com/user-attachments/assets/128b67f8-8023-4daa-ae4b-7a7ac73aebfe)
 
 
 
