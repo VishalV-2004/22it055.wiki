@@ -5,7 +5,11 @@
 ****
 **3]Git account created**
 ![image](https://github.com/user-attachments/assets/c732599b-bfab-46dc-a77d-18787ba7293e)
-4] docker account create
-5]Git resporitory
+**4] docker account create**
+![image](https://github.com/user-attachments/assets/ad3bcccd-dc4e-4536-acc1-bb6bd5c3e3af)
+**5]Git resporitory**
 ![image](https://github.com/user-attachments/assets/1532efbe-1f06-4928-8b30-4bede68215c7)
+**6] TEXT DOCUMENT**
+![image](https://github.com/user-attachments/assets/0650ee09-c9b7-4bee-a20d-7af518dd8b8d)
+
 
