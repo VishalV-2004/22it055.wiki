@@ -11,5 +11,8 @@
 ![image](https://github.com/user-attachments/assets/1532efbe-1f06-4928-8b30-4bede68215c7)
 **6] TEXT DOCUMENT**
 ![image](https://github.com/user-attachments/assets/0650ee09-c9b7-4bee-a20d-7af518dd8b8d)
+7]GIT CONFIGURE
+![image](https://github.com/user-attachments/assets/4cdb45a3-63b2-4e6b-b4c5-7a1f0c9e19bc)
+
 
 
