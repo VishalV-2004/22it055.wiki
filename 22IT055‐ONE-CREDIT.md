@@ -13,13 +13,13 @@
 ![image](https://github.com/user-attachments/assets/0650ee09-c9b7-4bee-a20d-7af518dd8b8d)
 
 
-****7]GIT USER AND MAIL****
+### ****7]GIT USER AND MAIL****
 ![image](https://github.com/user-attachments/assets/4cdb45a3-63b2-4e6b-b4c5-7a1f0c9e19bc)
 **8]GIT COMMIT**
 ![image](https://github.com/user-attachments/assets/006eff0c-8029-4026-a287-2f54ed3446df)
-**9]GIT LOG & BRANCH**
+### **9]GIT LOG & BRANCH**
 ![image](https://github.com/user-attachments/assets/7e2505d3-2a8f-4150-a90a-25da9c962fdf)
-**10] GIT PUSH**
+### **10] GIT PUSH**
 ![image](https://github.com/user-attachments/assets/128b67f8-8023-4daa-ae4b-7a7ac73aebfe)
 
 
