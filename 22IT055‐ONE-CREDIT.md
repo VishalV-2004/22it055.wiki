@@ -9,11 +9,11 @@
 ![image](https://github.com/user-attachments/assets/ad3bcccd-dc4e-4536-acc1-bb6bd5c3e3af)
 **5]Git resporitory**
 ![image](https://github.com/user-attachments/assets/1532efbe-1f06-4928-8b30-4bede68215c7)
-**6] GIT USER AND MAIL**
+**6] INFORMATION**
 ![image](https://github.com/user-attachments/assets/0650ee09-c9b7-4bee-a20d-7af518dd8b8d)
 
 
-****7]GIT CONFIGURE****
+****7]GIT USER AND MAIL****
 ![image](https://github.com/user-attachments/assets/4cdb45a3-63b2-4e6b-b4c5-7a1f0c9e19bc)
 **8]GIT COMMIT**
 ![image](https://github.com/user-attachments/assets/006eff0c-8029-4026-a287-2f54ed3446df)
