@@ -13,6 +13,8 @@
 ![image](https://github.com/user-attachments/assets/0650ee09-c9b7-4bee-a20d-7af518dd8b8d)
 **7]GIT CONFIGURE**
 ![image](https://github.com/user-attachments/assets/4cdb45a3-63b2-4e6b-b4c5-7a1f0c9e19bc)
+8]git commit
+![image](https://github.com/user-attachments/assets/006eff0c-8029-4026-a287-2f54ed3446df)
 
 
 
