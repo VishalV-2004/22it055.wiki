@@ -5,7 +5,7 @@
 ### 3]DOCKER NGINX
 ![image](https://github.com/user-attachments/assets/a2ba1bcc-0de8-4198-a03c-80654799315e)
 ### 4]DOCKER IMAGES
-![image](https://github.com/user-attachments/assets/bd0e4259-3081-4b0c-8572-b30786f8a6a)
+![image](https://github.com/user-attachments/assets/26dbde30-51c7-477c-a9b0-2d4af5e1a11f)
  ### 5]DOCKER RMI
 ![image](https://github.com/user-attachments/assets/db6ef5b5-157f-42ea-a30c-468b0afb12e1)
 
