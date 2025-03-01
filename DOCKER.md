@@ -3,7 +3,7 @@
 ### 2]DOCKER VERSION
 ![image](https://github.com/user-attachments/assets/ccd880a8-3495-479f-87f7-ebd4a8ceb108)
 ### 3]DOCKER NGINX
-![image](https://github.com/user-attachments/assets/fa7f06e9-d290-4b71-b66f-c0786402ed04)
+![image](https://github.com/user-attachments/assets/a2ba1bcc-0de8-4198-a03c-80654799315e)
 ### 4]HELLO WORLD
 ![image](https://github.com/user-attachments/assets/dcf0059a-6c0a-41ec-a071-71775cae1490)
 ### 5]RUN HELLO WORLD
