@@ -23,6 +23,14 @@
 ![image](https://github.com/user-attachments/assets/400bb72d-4b31-4b6e-995d-d48b00fb7246)
 ### 12]DOCKER IMAGE LS
 ![image](https://github.com/user-attachments/assets/563f7742-2120-4f4a-b2f2-34537dcf3f26)
+### 13]DOCKER RUN STARTED
+![image](https://github.com/user-attachments/assets/d15d7df8-fc18-45e8-a9b0-7ed6421772bd)
+### 14]DOCKER -D
+![image](https://github.com/user-attachments/assets/bf54991e-423c-45b4-87b4-e57f1d9b444a)
+15]DOCKER PS
+![image](https://github.com/user-attachments/assets/0d0b7498-18dc-4215-a1ed-f359e4fd9443)
+
+
 
 
 
