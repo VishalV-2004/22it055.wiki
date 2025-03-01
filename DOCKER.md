@@ -4,7 +4,7 @@
 ![image](https://github.com/user-attachments/assets/ccd880a8-3495-479f-87f7-ebd4a8ceb108)
 ### 3]DOCKER NGINX
 ![image](https://github.com/user-attachments/assets/a2ba1bcc-0de8-4198-a03c-80654799315e)
-### 4]HELLO WORLD
+### 4]DOCKER PULL
 ![image](https://github.com/user-attachments/assets/dcf0059a-6c0a-41ec-a071-71775cae1490)
-### 5]RUN HELLO WORLD
+### 5]DOCKER RUN 
 ![image](https://github.com/user-attachments/assets/312408e8-a9aa-43fe-ab20-b623172fd048)
