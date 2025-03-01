@@ -19,5 +19,8 @@
 ![image](https://github.com/user-attachments/assets/f3b7dba0-fa40-4228-aab7-09e47c3e8021)
 ### 10]DOCKER LS
 ![image](https://github.com/user-attachments/assets/611ecce9-697a-47f0-98df-cd2930e19bce)
+11]DOCKER GETTING
+![image](https://github.com/user-attachments/assets/400bb72d-4b31-4b6e-995d-d48b00fb7246)
+
 
 
