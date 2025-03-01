@@ -35,6 +35,7 @@
 ![image](https://github.com/user-attachments/assets/0f2e0fb4-494a-43c3-9fda-639ef73a9c55)
 ### 18]PORT CHNAGED 
 ![image](https://github.com/user-attachments/assets/cea016b0-0143-4a66-8183-9df9056d64ba)
-
+### 19]DOCKER HOST
+![image](https://github.com/user-attachments/assets/376892a1-efde-4272-a89c-97f3788a1d9f)
 
 
