@@ -29,8 +29,12 @@
 ![image](https://github.com/user-attachments/assets/bf54991e-423c-45b4-87b4-e57f1d9b444a)
 ### 15]DOCKER PS
 ![image](https://github.com/user-attachments/assets/0d0b7498-18dc-4215-a1ed-f359e4fd9443)
-
-
+### 16]DOCKER -D -P
+![image](https://github.com/user-attachments/assets/e95ec076-c866-496e-a6c0-61235df51488)
+### 17]DOCKER PORT CHANGE
+![image](https://github.com/user-attachments/assets/0f2e0fb4-494a-43c3-9fda-639ef73a9c55)
+### 18]PORT CHNAGED 
+![image](https://github.com/user-attachments/assets/cea016b0-0143-4a66-8183-9df9056d64ba)
 
 
 
