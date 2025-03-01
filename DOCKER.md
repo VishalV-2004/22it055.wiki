@@ -27,7 +27,7 @@
 ![image](https://github.com/user-attachments/assets/d15d7df8-fc18-45e8-a9b0-7ed6421772bd)
 ### 14]DOCKER -D
 ![image](https://github.com/user-attachments/assets/bf54991e-423c-45b4-87b4-e57f1d9b444a)
-15]DOCKER PS
+### 15]DOCKER PS
 ![image](https://github.com/user-attachments/assets/0d0b7498-18dc-4215-a1ed-f359e4fd9443)
 
 
