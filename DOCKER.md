@@ -5,4 +5,4 @@
 ### 3]DOCKER NGINX
 ![image](https://github.com/user-attachments/assets/fa7f06e9-d290-4b71-b66f-c0786402ed04)
 ### 4]HELLO WORLD
-![image](https://github.com/user-attachments/assets/e1187272-e98b-4080-b120-fb145bd450c6)
+![image](https://github.com/user-attachments/assets/dcf0059a-6c0a-41ec-a071-71775cae1490)
