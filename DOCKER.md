@@ -17,4 +17,7 @@
 ![image](https://github.com/user-attachments/assets/dac3792b-7526-4bbf-8515-66c80e1f313b)
 ### 9]DOCKER RM
 ![image](https://github.com/user-attachments/assets/f3b7dba0-fa40-4228-aab7-09e47c3e8021)
+10]DOCKER LS
+![image](https://github.com/user-attachments/assets/611ecce9-697a-47f0-98df-cd2930e19bce)
+
 
