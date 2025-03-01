@@ -5,9 +5,11 @@
 ### 3]DOCKER NGINX
 ![image](https://github.com/user-attachments/assets/a2ba1bcc-0de8-4198-a03c-80654799315e)
 ### 4]DOCKER IMAGES
-![image](https://github.com/user-attachments/assets/bd0e4259-3081-4b0c-8572-b30786f8a6a2)
+![image](https://github.com/user-attachments/assets/bd0e4259-3081-4b0c-8572-b30786f8a6a)
+ ### 5]DOCKER RMI
+![image](https://github.com/user-attachments/assets/db6ef5b5-157f-42ea-a30c-468b0afb12e1)
 
-### 5]DOCKER PULL
+### 6]DOCKER PULL
 ![image](https://github.com/user-attachments/assets/dcf0059a-6c0a-41ec-a071-71775cae1490)
-### 6]DOCKER RUN 
+### 7]DOCKER RUN 
 ![image](https://github.com/user-attachments/assets/312408e8-a9aa-43fe-ab20-b623172fd048)
