@@ -15,3 +15,6 @@
 ![image](https://github.com/user-attachments/assets/312408e8-a9aa-43fe-ab20-b623172fd048)
 ### 8]DOCKER CONTAINER
 ![image](https://github.com/user-attachments/assets/dac3792b-7526-4bbf-8515-66c80e1f313b)
+### 9]DOCKER RM
+![image](https://github.com/user-attachments/assets/f3b7dba0-fa40-4228-aab7-09e47c3e8021)
+
