@@ -4,4 +4,7 @@
 ![image](https://github.com/user-attachments/assets/dc60d837-2cbc-4b2e-958c-ce537b38bc25)
 ### 3]SOURCE CODE ENTERED
 ![image](https://github.com/user-attachments/assets/202fe243-2584-433f-a195-184e84ab586a)
+### 4]WORKFLOW 
+![image](https://github.com/user-attachments/assets/9c340959-d1b1-460a-b285-0ffb6438ec55)
+
 
