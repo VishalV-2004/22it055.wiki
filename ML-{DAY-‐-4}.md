@@ -6,5 +6,8 @@
 ![image](https://github.com/user-attachments/assets/202fe243-2584-433f-a195-184e84ab586a)
 ### 4]WORKFLOW 
 ![image](https://github.com/user-attachments/assets/9c340959-d1b1-460a-b285-0ffb6438ec55)
+### 5]DOCKER JOB
+![image](https://github.com/user-attachments/assets/cc28559b-2695-4c21-a585-7da8f9881600)
+
 
 
